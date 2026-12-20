@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Deskwise | Library help desk</title
+  ><style>
+    body {
+      background: #f6f4ee;
+      color: #1b2442;
+      font: 17px/1.45 Arial;
+      margin: 4vw auto;
+      max-width: 900px;
+      padding: 0 4vw;
+    }
+    header,
+    section {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    header {
+      font: bold 14px monospace;
+      border-bottom: 2px solid;
+      padding-bottom: 12px;
+    }
+    h1 {
+      font: normal clamp(40px, 6vw, 64px)/1 Georgia;
+      letter-spacing: -2px;
+      margin: 25px 0 12px;
+    }
+    main {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin: 20px 0;
+    }
+    article,
+    aside {
+      border-radius: 18px;
+      background: white;
+      padding: 20px;
+    }
+    aside {
+      background: #222951;
+      color: white;
+    }
+    textarea,
+    button,
+    select {
+      font: inherit;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      padding: 10px;
+      background: #fff;
+      cursor: pointer;
+      color: #222951;
+    }
+    textarea {
+      width: 100%;
+      box-sizing: border-box;
+      margin: 12px 0;
+      cursor: text;
+    }
+    small {
+      font: bold 13px monospace;
+    }
+    h2 {
+      color: #c8f786;
+      margin: 10px 0;
+    }
+    i {
+      display: block;
+      height: 6px;
+      background: #c8f786;
+      margin: 6px 0 12px;
+    }
+    summary {
+      cursor: pointer;
+    }
+    #teach {
+      background: #c8f786;
+    }
+    #list {
+      overflow-wrap: anywhere;
+    }
+    @media (max-width: 700px) {
+      main {
+        grid-template-columns: auto;
+      }
+    }
+  </style>
+  <header>DW / DESKWISE <span>LOCAL ONLY • EN</span></header>
+  <h1>Which library desk can help?</h1>
+  Test a sample or type a short request without names or account details.
+  <main>
+    <article>
+      <label for="q">Visitor request</label
+      ><textarea id="q" rows="3" maxlength="300">
+renew my overdue book</textarea>
+      <section>
+        <button id="mixed">Mixed request</button
+        ><button id="unknown">New words</button>
+      </section>
+      <p id="evidence"></p>
+      <button id="reset">Reset session</button>
+    </article>
+    <aside aria-live="polite">
+      <small>MODEL SUGGESTION</small>
+      <h2 id="answer"></h2>
+      <div id="bars"></div>
+      <small>Relative scores • uncalibrated</small>
+    </aside>
+  </main>
+  <section>
+    <label for="dest">Teach this example</label
+    ><select id="dest">
+      <option>Loans</option>
+      <option>Computers</option>
+      <option>Study rooms</option></select
+    ><button id="teach">Add to session</button>
+  </section>
+  <p id="status" role="status"></p>
+  <details>
+    <summary>Inspect examples and method</summary>
+    Multinomial naive Bayes with equal priors and add-one smoothing. Fewer than
+    two familiar words, a top score below 65%, or competing strong cues send the
+    request to a human. Illustrative English phrases only. Local examples
+    disappear on reset or reload. No request is sent.
+    <div id="list"></div>
+  </details>
+  <script src="app.js"></script>
+</html>
