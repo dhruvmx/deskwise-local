@@ -12,3 +12,7 @@ Created for AI for Humanity. OpenAI Codex generated the idea, dataset, implement
 ![Initial case](before.jpg)
 
 ![Alternative case](after.jpg)
+
+## Coverage audit
+
+Run `node audit.js`. Each phrase is withheld once and classified with the remaining 14. The demo correctly routes three requests and defers twelve, including every computer and room example. No incorrect automatic suggestions occurred on this tiny synthetic set. Coverage is only 20%. The canned examples demonstrate behavior on familiar vocabulary and should not be treated as evidence of generalization. A pilot would need consented, independently labelled, multilingual examples and a separate evaluation set.
